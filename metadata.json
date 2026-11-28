@@ -1,0 +1,6 @@
+{
+  "name": "KrishiVaani",
+  "description": "Voice-first AI agricultural assistant for Indian farmers with multimodal crop analysis, crop health tracking, farmer community alerts, and agricultural expert connect.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

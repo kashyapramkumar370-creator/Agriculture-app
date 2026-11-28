@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', 'Noto Sans Devanagari', Georgia, serif;
+    --font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #fdfcf9;
+    color: #1a1c19;
+    line-height: 1.6;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #1b5e3a;
+    outline-offset: 2px;
+  }
+}
+
+.kv-meta {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: rgba(26, 28, 25, 0.55);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.kv-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e2df;
+  box-shadow: 0 1px 2px rgba(26, 28, 25, 0.03);
+}
+
+@keyframes kv-voice-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(185, 28, 28, 0.35), 0 0 0 8px rgba(254, 226, 226, 0.9);
+  }
+  70% {
+    box-shadow: 0 0 0 18px rgba(185, 28, 28, 0), 0 0 0 10px rgba(254, 226, 226, 0.45);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(185, 28, 28, 0), 0 0 0 8px rgba(254, 226, 226, 0.9);
+  }
+}
+
+.kv-listening-halo {
+  animation: kv-voice-ring 1.6s ease-out infinite;
+}
+
+@keyframes kv-wave-bar {
+  0%, 100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.kv-wave-bar {
+  transform-origin: center;
+  animation: kv-wave-bar 0.75s ease-in-out infinite;
+}
+
+.kv-wave-bar-delay-1 {
+  animation-delay: 0.15s;
+}
+
+.kv-wave-bar-delay-2 {
+  animation-delay: 0.3s;
+}
+
+@keyframes kv-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.kv-enter {
+  animation: kv-fade-up 0.22s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "/",
+  "name": "KrishiVaani — Voice-First Agricultural Assistant",
+  "short_name": "KrishiVaani",
+  "description": "Voice-first AI agricultural assistant and 100% desi farming mentor for Indian farmers, with offline cached crop guides and reports.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#1B5E3A",
+  "background_color": "#F7F8F5",
+  "lang": "hi"
+}
